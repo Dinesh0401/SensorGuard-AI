@@ -10,7 +10,7 @@ Project · ML/MLOps research portfolio · v0.1
 [![Python research CI](https://github.com/Dinesh0401/SensorGuard-AI/actions/workflows/ci.yml/badge.svg)](https://github.com/Dinesh0401/SensorGuard-AI/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-475569.svg)](LICENSE)
 
-[Quick start](#quick-start) · [Experiment design](#experiment-design) · [Historical replay](#historical-replay) · [Research limits](#research-limits)
+[Quick start](#quick-start) · [Site Link](https://dinesh0401.github.io/SensorGuard-AI/) [Experiment design](#experiment-design) · [Historical replay](#historical-replay) · [Research limits](#research-limits)
 
 </div>
 
