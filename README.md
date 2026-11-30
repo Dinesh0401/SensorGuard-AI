@@ -4,7 +4,7 @@
 
 **Air-quality forecasting when sensor readings go missing**
 
-Project 03 · ML/MLOps research portfolio · v0.1
+Project · ML/MLOps research portfolio · v0.1
 
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](pyproject.toml)
 [![Python research CI](https://github.com/Dinesh0401/SensorGuard-AI/actions/workflows/ci.yml/badge.svg)](https://github.com/Dinesh0401/SensorGuard-AI/actions/workflows/ci.yml)
